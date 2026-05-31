@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="22f5cbc3-4932-44cb-a4b9-c74e8ef31365" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/ach1.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach1.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ach2.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach2.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ach3.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach3.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ach4.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach4.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ach5.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach5.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ach6.html" beforeDir="false" afterPath="$PROJECT_DIR$/ach6.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/achievements.html" beforeDir="false" afterPath="$PROJECT_DIR$/achievements.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/announcement.html" beforeDir="false" afterPath="$PROJECT_DIR$/announcement.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application.html" beforeDir="false" afterPath="$PROJECT_DIR$/application.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article1.html" beforeDir="false" afterPath="$PROJECT_DIR$/article1.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article2.html" beforeDir="false" afterPath="$PROJECT_DIR$/article2.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article3.html" beforeDir="false" afterPath="$PROJECT_DIR$/article3.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article4.html" beforeDir="false" afterPath="$PROJECT_DIR$/article4.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article5.html" beforeDir="false" afterPath="$PROJECT_DIR$/article5.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article6.html" beforeDir="false" afterPath="$PROJECT_DIR$/article6.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article7.html" beforeDir="false" afterPath="$PROJECT_DIR$/article7.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article8.html" beforeDir="false" afterPath="$PROJECT_DIR$/article8.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/article9.html" beforeDir="false" afterPath="$PROJECT_DIR$/article9.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/campus-lifestyle.html" beforeDir="false" afterPath="$PROJECT_DIR$/campus-lifestyle.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/choose-major.html" beforeDir="false" afterPath="$PROJECT_DIR$/choose-major.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/coming-soon.html" beforeDir="false" afterPath="$PROJECT_DIR$/coming-soon.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/achievements.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/achievements.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/announcement.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/announcement.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/application.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/application.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/article6.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/article6.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/campus-lifestyle.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/campus-lifestyle.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/choose-major.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/choose-major.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/coming-soon.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/coming-soon.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/debates.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/debates.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/grade-calculator.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/grade-calculator.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/matches.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/matches.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/party-activities.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/party-activities.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/sports-activities.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/sports-activities.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/studandexams.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/studandexams.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/student-thoughts.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/student-thoughts.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/studentlife.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/studentlife.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/debates.html" beforeDir="false" afterPath="$PROJECT_DIR$/debates.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ev-article1.html" beforeDir="false" afterPath="$PROJECT_DIR$/ev-article1.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ev-article2.html" beforeDir="false" afterPath="$PROJECT_DIR$/ev-article2.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/events-news.html" beforeDir="false" afterPath="$PROJECT_DIR$/events-news.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grade-calculator.html" beforeDir="false" afterPath="$PROJECT_DIR$/grade-calculator.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/home.html" beforeDir="false" afterPath="$PROJECT_DIR$/home.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/matches.html" beforeDir="false" afterPath="$PROJECT_DIR$/matches.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/party-activities.html" beforeDir="false" afterPath="$PROJECT_DIR$/party-activities.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sports-activities.html" beforeDir="false" afterPath="$PROJECT_DIR$/sports-activities.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/studandexams.html" beforeDir="false" afterPath="$PROJECT_DIR$/studandexams.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/student-thoughts.html" beforeDir="false" afterPath="$PROJECT_DIR$/student-thoughts.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/studentlife.html" beforeDir="false" afterPath="$PROJECT_DIR$/studentlife.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="3EDTtWhLAAdJKEXMUfqsuz4er06" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="22f5cbc3-4932-44cb-a4b9-c74e8ef31365" name="Changes" comment="" />
+      <created>1779712354704</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779712354704</updated>
+      <workItem from="1779712355895" duration="10000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
